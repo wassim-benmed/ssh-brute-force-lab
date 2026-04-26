@@ -1,0 +1,10 @@
+﻿REFLECTION QUESTIONS ANSWERS
+
+Q1: AuthenticationException vs generic Exception?
+A1: AuthenticationException = wrong password. Generic Exception = network error.
+
+Q2: Race condition without threading.Event?
+A2: Two threads could both find password and both print success.
+
+Q3: fail2ban with 20 threads?
+A3: No - 20 failures too fast, fail2ban blocks IP.
